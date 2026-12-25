@@ -12,14 +12,14 @@
     <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23888888" width="14" height="14" alt="Security" /> security &nbsp;•&nbsp;
     <img src="https://api.iconify.design/lucide/cpu.svg?color=%23888888" width="14" height="14" alt="Low-level" /> low-level &nbsp;•&nbsp;
     <img src="https://api.iconify.design/lucide/server.svg?color=%23888888" width="14" height="14" alt="Backend" /> backend<br><br>
-     <b>Driven by clean code, efficiency, and digital innovation.</b>
+     <b>Focused on code, systems, and innovation.</b>
 </p>
 
 
 <hr>
 
 <div align="center">
-  
+
 <code>mark@archlinux:~$ ls -la ~/tech-stack</code>
 
 <br>
@@ -55,7 +55,7 @@
 _Favorite programming language: Java :coffee:_  
 _My side interests are :penguin: Linux, and :computer: servers._
  <hr>
- 
+
    ### Social Media
 </div>
 <p align="center">
@@ -79,16 +79,16 @@ _My side interests are :penguin: Linux, and :computer: servers._
 </p>
 
  <div align="center">
-    
+
   #### `$ git log --stat`
-  
+
   <details>
     <summary>Click to view my stats</summary>
     <br>
-   
+
    ![](https://raw.githubusercontent.com/PHNexus/PHNexus/main/profile-3d-contrib/profile-night-green.svg)
   </details>
-   
+
 </div>
 
 <p align="center">
@@ -98,4 +98,3 @@ _My side interests are :penguin: Linux, and :computer: servers._
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/PHNexus/PHNexus/output/github-contribution-grid-snake.svg">
 </picture>
 </p>
-
